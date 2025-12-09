@@ -1,0 +1,17 @@
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+
+# logs
+*.log
+
+# build files
+build/
+out/
+
